@@ -1,0 +1,42 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change The Gradient Of Your Life</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <section>
+        <div>
+            <button id="myBtn">#051937</button>
+            <button id="myBtn2">#008793</button>
+        </div>
+
+        <!-- 👇 Gradient type and angle fields -->
+        <div class="field">
+            <label for="gradientType" style="color:white; font-weight:bold;">Gradient Type</label><br>
+            <select id="gradientType">
+                <option value="linear" selected>Linear</option>
+                <option value="radial">Radial</option>
+            </select>
+        </div>
+
+        <div class="field" id="angleField">
+            <label for="angle" style="color:white; font-weight:bold;">Angle (for linear)</label><br>
+            <input type="range" id="angle" min="0" max="360" value="90">
+            <div class="hint">Current Angle: <span id="angleValue">90</span>°</div>
+        </div>
+        <!-- 👆 End new fields -->
+
+        <h2>Copy your code here</h2>
+        <div class="copyCode">
+            background-image:linear-gradient(to right,rgb(92,145,229),rgb(152,63,198))
+        </div>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+</html>

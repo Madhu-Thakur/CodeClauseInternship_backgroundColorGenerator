@@ -1,0 +1,103 @@
+ /* Basic page setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(to right, rgb(92,145,229), rgb(152,63,198));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: background 0.5s ease-in-out;
+}
+
+/* Main section box */
+section {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Button container spacing */
+div {
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+button {
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 10px;
+    transition: transform 0.2s ease-in-out;
+}
+
+#myBtn {
+    background-color: #051937;
+    color: white;
+}
+
+#myBtn2 {
+    background-color: #008793;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+/* Copy box */
+.copyCode {
+    background: #222;
+    color: #fff;
+    padding: 10px;
+    margin-top: 10px;
+    display: inline-block;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+.copyCode:hover {
+    background: #444;
+}
+
+/* Dropdown + slider styling */
+select, input[type="range"] {
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+select {
+    background-color: #008793;
+    color: white;
+    font-size: 15px;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+.hint {
+    font-size: 12px;
+    color: white;
+}
+
+/* Hide angle field smoothly */
+#angleField {
+    transition: all 0.3s ease;
+}
